@@ -1,0 +1,72 @@
+.install-page { min-height: 100vh; overflow: hidden; background: radial-gradient(circle at 82% 20%, rgba(223, 210, 255, .46), transparent 32%), radial-gradient(circle at 5% 80%, rgba(244, 235, 255, .58), transparent 31%), #fcfbff; color: #25233e; }
+.install-container { width: min(100% - 88px, 1220px); margin: 0 auto; }
+.install-header { height: 86px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid #ece9f4; }
+.install-dashboard-link { display: inline-flex; align-items: center; gap: 7px; color: #6850d4; font-size: 12px; font-weight: 800; }
+.install-dashboard-link:hover { text-decoration: underline; }
+.install-grid { display: grid; grid-template-columns: minmax(0, 1.03fr) minmax(0, .97fr); align-items: center; gap: 42px; min-height: 690px; padding: 62px 0 85px; }
+.install-content { position: relative; z-index: 2; }
+.install-eyebrow { display: inline-flex; align-items: center; gap: 9px; color: #735be7; font-size: 10px; font-weight: 800; letter-spacing: 1.8px; }
+.install-eyebrow span { display: grid; place-items: center; width: 28px; height: 28px; border-radius: 8px; background: #efeaff; }
+.install-content h1 { margin: 20px 0 20px; font-family: "Plus Jakarta Sans Variable", sans-serif; font-size: clamp(49px, 5.2vw, 72px); line-height: 1.07; font-weight: 800; letter-spacing: -3.8px; }
+.install-content h1 span { background: linear-gradient(110deg, #6e52dc, #9e78f1); background-clip: text; -webkit-background-clip: text; color: transparent; }
+.install-intro { max-width: 510px; margin: 0 0 26px; color: #818399; font-size: 15px; line-height: 1.8; }
+.install-embed-notice { display: flex; align-items: flex-start; gap: 9px; max-width: 550px; margin: 0 0 17px; padding: 13px 15px; border: 1px solid #e8ddac; border-radius: 11px; background: #fffbeb; color: #8f6e20; font-size: 11px; line-height: 1.55; }
+.install-embed-notice svg { flex: none; margin-top: 1px; }
+.install-action-card { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; max-width: 570px; padding: 15px; border: 1px solid #e7e1f6; border-radius: 16px; background: #fff; box-shadow: 0 12px 32px rgba(65, 48, 131, .075); }
+.install-action-icon { display: grid; place-items: center; width: 47px; height: 47px; flex: none; border-radius: 12px; background: #eee9ff; color: #7458e0; }
+.install-action-copy { display: flex; flex: 1; min-width: 150px; flex-direction: column; gap: 4px; }
+.install-action-copy strong { font-size: 12px; font-weight: 800; }
+.install-action-copy span { color: #9594a7; font-size: 10px; line-height: 1.4; }
+.install-primary-action { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 42px; padding: 10px 14px; border: 0; border-radius: 9px; background: linear-gradient(130deg, #8066ec, #684bd2); color: #fff; font-size: 11px; font-weight: 800; white-space: nowrap; box-shadow: 0 6px 12px rgba(112, 82, 213, .18); cursor: pointer; }
+.install-primary-action:hover { background: #5f43c8; color: #fff; }
+.install-copy-inline { display: inline-flex; align-items: center; justify-content: center; gap: 6px; margin-left: auto; padding: 7px 9px; border: 0; background: transparent; color: #6e53d2; font-size: 10px; font-weight: 800; }
+.install-copy-inline:hover { text-decoration: underline; }
+.install-external-help { margin: 12px 2px 0; color: #9693aa; font-size: 10px; line-height: 1.5; }
+.install-external-help a { display: inline-flex; align-items: center; gap: 3px; color: #7054d4; font-weight: 800; }
+.install-external-help a:hover { text-decoration: underline; }
+.install-steps-heading { margin: 34px 0 15px; }
+.install-steps-heading > span { color: #7863d8; font-size: 10px; font-weight: 800; letter-spacing: 1.4px; }
+.install-steps-heading h2 { margin: 5px 0 0; font-size: 21px; letter-spacing: -.6px; }
+.install-steps { display: flex; flex-direction: column; gap: 9px; }
+.install-step { display: flex; align-items: flex-start; gap: 12px; padding: 13px 15px; border: 1px solid #ebe9f3; border-radius: 12px; background: rgba(255,255,255,.74); }
+.install-step-number { display: grid; place-items: center; width: 28px; height: 28px; flex: none; border-radius: 8px; background: #f0ecff; color: #7155d8; font-size: 10px; font-weight: 800; }
+.install-step strong { display: block; margin: 1px 0 4px; font-size: 11px; }
+.install-step p { max-width: 450px; margin: 0; color: #8b8ba0; font-size: 10px; line-height: 1.55; }
+.install-help-note { display: flex; align-items: flex-start; gap: 9px; margin-top: 16px; padding: 13px; border-radius: 10px; background: #f0ebff; color: #6752b4; font-size: 11px; line-height: 1.5; }
+.install-help-note svg { flex: none; }
+.install-footnote { margin: 21px 0 0; color: #a2a0b4; font-size: 10px; line-height: 1.6; }
+.install-visual { position: relative; height: 615px; min-width: 0; }
+.install-visual-glow { position: absolute; top: 50px; left: 0; width: 100%; height: 470px; border-radius: 50%; background: radial-gradient(circle, #e4dbff 0%, #f3efff 52%, transparent 71%); }
+.install-phone { position: absolute; top: 17px; left: 9%; width: 278px; height: 540px; padding: 28px 14px 15px; overflow: hidden; border: 8px solid #232039; border-radius: 39px; background: #f8f8fc; box-shadow: 0 29px 55px rgba(41, 33, 93, .25), 0 5px 16px rgba(41,33,93,.12); transform: rotate(-5deg); }
+.install-phone-notch { position: absolute; top: 0; left: 35%; width: 30%; height: 18px; border-radius: 0 0 11px 11px; background: #232039; }
+.install-phone-status { display: flex; justify-content: space-between; padding: 0 8px 13px; color: #23233a; font-size: 9px; font-weight: 800; }
+.install-phone-status span { letter-spacing: 2px; font-size: 8px; }
+.install-phone-brand { display: flex; align-items: center; gap: 4px; margin-bottom: 24px; font-family: "Plus Jakarta Sans Variable", sans-serif; font-size: 14px; font-weight: 800; letter-spacing: -.5px; }
+.install-phone-brand .brand-mark { width: 22px; height: 22px; border-radius: 6px; }
+.install-phone-brand > span:last-child { color: #775de8; margin-left: -4px; }
+.install-phone-copy small { display: block; color: #7b63dd; font-size: 7px; font-weight: 800; letter-spacing: 1px; }
+.install-phone-copy strong { display: block; margin-top: 7px; color: #23233a; font-family: "Plus Jakarta Sans Variable", sans-serif; font-size: 17px; letter-spacing: -.5px; }
+.install-phone-copy > span { display: block; margin-top: 4px; color: #9999ac; font-size: 9px; }
+.install-phone-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 20px; }
+.install-phone-stats > div { padding: 12px; border: 1px solid #eae7f5; border-radius: 10px; background: #fff; }
+.install-phone-stats span { display: block; color: #9697a8; font-size: 8px; }
+.install-phone-stats strong { display: block; margin-top: 4px; color: #27223e; font-size: 20px; }
+.install-phone-list { margin-top: 14px; padding: 13px 12px; border: 1px solid #eeecf5; border-radius: 10px; background: #fff; }
+.install-phone-list > strong { display: block; padding-bottom: 6px; color: #29253e; font-size: 10px; }
+.install-phone-list > div { display: flex; align-items: center; gap: 7px; min-height: 36px; border-top: 1px solid #f3f1f7; color: #4a485c; font-size: 9px; }
+.install-phone-list > div svg { display: grid; place-items: center; width: 15px; height: 15px; padding: 2px; border-radius: 4px; background: #735be7; color: #fff; }
+.install-phone-empty-check { width: 15px; height: 15px; border: 1px solid #d9d6e5; border-radius: 4px; }
+.install-phone-tabbar { position: absolute; right: 0; bottom: 0; left: 0; display: flex; justify-content: space-around; align-items: center; height: 52px; border-top: 1px solid #ebeaf3; background: #fff; color: #9b9caf; }
+.install-phone-tabbar svg:first-child { color: #745ce7; }
+.install-phone-tabbar span { font-size: 12px; }
+.install-qr-card { position: absolute; right: 0; bottom: 22px; width: 207px; padding: 17px; border: 1px solid #ebe7f4; border-radius: 16px; background: #fff; text-align: center; box-shadow: 0 17px 35px rgba(58, 44, 122, .14); transform: rotate(4deg); }
+.install-qr-code { display: grid; place-items: center; min-height: 158px; border: 1px solid #f0edf7; border-radius: 9px; background: #fff; }
+.install-qr-placeholder { width: 154px; height: 154px; border-radius: 8px; background: #f4f2fa; }
+.install-qr-card strong { display: block; margin-top: 11px; font-size: 11px; }
+.install-qr-card p { margin: 4px 0 10px; color: #9a99aa; font-size: 9px; line-height: 1.4; }
+.install-qr-card button { display: inline-flex; align-items: center; gap: 5px; padding: 7px 9px; border: 1px solid #e8e2fa; border-radius: 7px; background: #f6f3ff; color: #6d53d2; font-size: 9px; font-weight: 800; }
+.install-footer { display: flex; justify-content: space-between; align-items: center; padding: 25px 0 35px; border-top: 1px solid #eceaf4; color: #9998aa; font-size: 11px; }
+.install-footer a { color: #7057d8; font-weight: 800; }
+@media (max-width: 1050px) { .install-container { width: min(100% - 56px, 1150px); }.install-grid { gap: 12px; }.install-phone { left: 1%; }.install-qr-card { right: -12px; } }
+@media (max-width: 780px) { .install-container { width: min(100% - 36px, 640px); }.install-header { height: 71px; }.install-dashboard-link { font-size: 11px; }.install-grid { display: block; min-height: 0; padding: 37px 0 60px; }.install-content h1 { font-size: clamp(44px, 11vw, 65px); letter-spacing: -2.7px; }.install-intro { font-size: 14px; }.install-visual { display: none; }.install-action-card { padding: 13px; }.install-primary-action { width: 100%; }.install-copy-inline { width: 100%; margin-left: 0; }.install-steps-heading { margin-top: 30px; }.install-footer { padding: 20px 0 30px; } }
+@media (max-width: 420px) { .install-action-copy { min-width: 0; }.install-content h1 { font-size: 43px; }.install-step { padding: 12px; }.install-footer { font-size: 10px; } }

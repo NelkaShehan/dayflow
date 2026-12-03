@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="dayflow app icon">
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#29204e"/>
+      <stop offset=".52" stop-color="#6246be"/>
+      <stop offset="1" stop-color="#9474f0"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#c8b9ff" stop-opacity=".65"/>
+      <stop offset="1" stop-color="#c8b9ff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#background)"/>
+  <circle cx="445" cy="74" r="295" fill="url(#glow)"/>
+  <circle cx="37" cy="484" r="172" fill="#16112e" opacity=".2"/>
+  <path d="M125 260 L217 348 L386 169" fill="none" stroke="#ffffff" stroke-width="62" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M125 115 L135 136 L156 146 L135 156 L125 177 L115 156 L94 146 L115 136 Z" fill="#baf5d8" opacity=".96"/>
+</svg>

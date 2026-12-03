@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#664bca" />
+  <title>You're offline · dayflow</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { min-height: 100dvh; margin: 0; display: grid; place-items: center; padding: 24px; background: radial-gradient(circle at 80% 15%, #e9e1ff, transparent 36%), #f7f8fc; color: #24213e; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    main { width: min(100%, 390px); padding: 35px 30px; border: 1px solid #e9e5f2; border-radius: 24px; background: white; text-align: center; box-shadow: 0 22px 55px rgba(47, 38, 105, .1); }
+    img { width: 64px; height: 64px; border-radius: 18px; }
+    h1 { margin: 20px 0 8px; font-size: 25px; letter-spacing: -.7px; }
+    p { margin: 0; color: #85869a; font-size: 14px; line-height: 1.6; }
+    button { width: 100%; margin-top: 26px; padding: 13px 18px; border: 0; border-radius: 11px; background: #7054d4; color: white; font-size: 14px; font-weight: 700; cursor: pointer; }
+    small { display: block; margin-top: 20px; color: #aaa9ba; font-size: 11px; }
+  </style>
+</head>
+<body>
+  <main>
+    <img src="/icons/icon-192.png" alt="dayflow" />
+    <h1>A little pause, that's all.</h1>
+    <p>You're offline right now. Reconnect to see your latest tasks and keep your progress in sync.</p>
+    <button type="button" onclick="location.reload()">Try again</button>
+    <small>dayflow · Your space to get things done</small>
+  </main>
+</body>
+</html>
